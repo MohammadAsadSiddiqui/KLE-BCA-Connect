@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#111827;
+}
+
+/* Navbar */
+.navbar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    background:#0f172a;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* Logo */
+.logo-section{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    color:white;
+}
+
+.logo-section img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid white;
+}
+
+.logo-section h2{
+    font-size:22px;
+}
+
+.logo-section p{
+    font-size:14px;
+    color:#cbd5e1;
+}
+
+/* Navigation */
+.nav-menu{
+    display:flex;
+    gap:25px;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-menu a:hover{
+    color:#38bdf8;
+}
+
+/* Right Side */
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+/* Search */
+.search-box input{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    width:200px;
+}
+
+/* Login Icon */
+.login-icon{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#38bdf8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-icon i{
+    color:white;
+    font-size:18px;
+}
+
+.login-icon:hover{
+    background:#0284c7;
+}
+
+/* Hero */
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+
+    background:
+    linear-gradient(rgba(15,23,42,0.7),
+    rgba(15,23,42,0.7)),
+    url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1400&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:30px;
+    line-height:1.7;
+}
+
+/* Hero Button */
+.hero button{
+    padding:14px 28px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    background:#0284c7;
+}
+
+/* About */
+.about{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.about h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about p{
+    max-width:850px;
+    margin:auto;
+    color:#475569;
+    line-height:1.8;
+}
+
+/* Sections */
+.cards-section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+/* Cards */
+.cards-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:40px 30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:#0f172a;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:0 auto 25px;
+    font-size:30px;
+}
+
+.card h3{
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#64748b;
+    line-height:1.7;
+}
+
+/* Sports Background */
+.sports-bg{
+    background:#e2e8f0;
+}
+
+/* Footer */
+.footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+    .nav-menu{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .section-title,
+    .about h2{
+        font-size:30px;
+    }
+
+    .search-box input{
+        width:150px;
+    }
+}
